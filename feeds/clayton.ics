@@ -24,207 +24,8 @@ TZNAME:MST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:clayton-trivia-night-4-2026-11-03@denver-community-event-feeds
-DTSTAMP:20261201T015518Z
-DTSTART;TZID=America/Denver:20261103T190000
-DTEND;TZID=America/Denver:20261103T203000
-SUMMARY:Trivia Night
-DESCRIPTION:Public listing\; many Clayton activities require membership or 
- a member guest invitation. Check access at the organizer link before atten
- ding.\n\nhttps://www.claytondenver.com/events/trivia-night-4/
-LOCATION:See organizer listing
-URL:https://www.claytondenver.com/events/trivia-night-4/
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:clayton-building-better-businesses-1-2026-11-06@denver-community-event-
- feeds
-DTSTAMP:20261201T015518Z
-DTSTART;TZID=America/Denver:20261106T093000
-DTEND;TZID=America/Denver:20261106T110000
-SUMMARY:Building Better Businesses
-DESCRIPTION:Public listing\; many Clayton activities require membership or 
- a member guest invitation. Check access at the organizer link before atten
- ding.\n\nhttps://www.claytondenver.com/events/building-better-businesses-1
- /
-LOCATION:See organizer listing
-URL:https://www.claytondenver.com/events/building-better-businesses-1/
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:clayton-comedy-night-ft-calvin-evans-2026-11-06@denver-community-event-
- feeds
-DTSTAMP:20261201T015518Z
-DTSTART;TZID=America/Denver:20261106T190000
-DTEND;TZID=America/Denver:20261106T210000
-SUMMARY:Comedy Night ft. Calvin Evans
-DESCRIPTION:Public listing\; many Clayton activities require membership or 
- a member guest invitation. Check access at the organizer link before atten
- ding.\n\nhttps://www.claytondenver.com/events/comedy-night-ft-calvin-evans
- /
-LOCATION:See organizer listing
-URL:https://www.claytondenver.com/events/comedy-night-ft-calvin-evans/
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:clayton-trivia-night-4-2026-11-10@denver-community-event-feeds
-DTSTAMP:20261201T015518Z
-DTSTART;TZID=America/Denver:20261110T190000
-DTEND;TZID=America/Denver:20261110T203000
-SUMMARY:Trivia Night
-DESCRIPTION:Public listing\; many Clayton activities require membership or 
- a member guest invitation. Check access at the organizer link before atten
- ding.\n\nhttps://www.claytondenver.com/events/trivia-night-4/
-LOCATION:See organizer listing
-URL:https://www.claytondenver.com/events/trivia-night-4/
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:clayton-mah-jongg-open-play-guided-play-2026-11-12@denver-community-eve
- nt-feeds
-DTSTAMP:20261201T015518Z
-DTSTART;TZID=America/Denver:20261112T180000
-DTEND;TZID=America/Denver:20261112T203000
-SUMMARY:Mah Jongg Open Play & Guided Play
-DESCRIPTION:Public listing\; many Clayton activities require membership or 
- a member guest invitation. Check access at the organizer link before atten
- ding.\n\nhttps://www.claytondenver.com/events/mah-jongg-open-play-guided-p
- lay/
-LOCATION:See organizer listing
-URL:https://www.claytondenver.com/events/mah-jongg-open-play-guided-play/
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:clayton-building-better-businesses-1-2026-11-13@denver-community-event-
- feeds
-DTSTAMP:20261201T015518Z
-DTSTART;TZID=America/Denver:20261113T093000
-DTEND;TZID=America/Denver:20261113T110000
-SUMMARY:Building Better Businesses
-DESCRIPTION:Public listing\; many Clayton activities require membership or 
- a member guest invitation. Check access at the organizer link before atten
- ding.\n\nhttps://www.claytondenver.com/events/building-better-businesses-1
- /
-LOCATION:See organizer listing
-URL:https://www.claytondenver.com/events/building-better-businesses-1/
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:clayton-kids-club-johnnys-junior-fitness-2026-11-15@denver-community-ev
- ent-feeds
-DTSTAMP:20261201T015518Z
-DTSTART;TZID=America/Denver:20261115T100000
-DTEND;TZID=America/Denver:20261115T110000
-SUMMARY:Kids Club: Johnny's Junior Fitness
-DESCRIPTION:Public listing\; many Clayton activities require membership or 
- a member guest invitation. Check access at the organizer link before atten
- ding.\n\nhttps://www.claytondenver.com/events/kids-club-johnnys-junior-fit
- ness/
-LOCATION:See organizer listing
-URL:https://www.claytondenver.com/events/kids-club-johnnys-junior-fitness/
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:clayton-clayton-book-club-great-expectations-by-charles-dickens-2026-11
- -16@denver-community-event-feeds
-DTSTAMP:20261201T015518Z
-DTSTART;TZID=America/Denver:20261116T180000
-DTEND;TZID=America/Denver:20261116T200000
-SUMMARY:Clayton Book Club: Great Expectations by Charles Dickens
-DESCRIPTION:Public listing\; many Clayton activities require membership or 
- a member guest invitation. Check access at the organizer link before atten
- ding.\n\nhttps://www.claytondenver.com/events/clayton-book-club-great-expe
- ctations-by-charles-dickens/
-LOCATION:See organizer listing
-URL:https://www.claytondenver.com/events/clayton-book-club-great-expectatio
- ns-by-charles-dickens/
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:clayton-trivia-night-4-2026-11-17@denver-community-event-feeds
-DTSTAMP:20261201T015518Z
-DTSTART;TZID=America/Denver:20261117T190000
-DTEND;TZID=America/Denver:20261117T203000
-SUMMARY:Trivia Night
-DESCRIPTION:Public listing\; many Clayton activities require membership or 
- a member guest invitation. Check access at the organizer link before atten
- ding.\n\nhttps://www.claytondenver.com/events/trivia-night-4/
-LOCATION:See organizer listing
-URL:https://www.claytondenver.com/events/trivia-night-4/
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:clayton-building-better-businesses-1-2026-11-20@denver-community-event-
- feeds
-DTSTAMP:20261201T015518Z
-DTSTART;TZID=America/Denver:20261120T093000
-DTEND;TZID=America/Denver:20261120T110000
-SUMMARY:Building Better Businesses
-DESCRIPTION:Public listing\; many Clayton activities require membership or 
- a member guest invitation. Check access at the organizer link before atten
- ding.\n\nhttps://www.claytondenver.com/events/building-better-businesses-1
- /
-LOCATION:See organizer listing
-URL:https://www.claytondenver.com/events/building-better-businesses-1/
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:clayton-trivia-night-4-2026-11-24@denver-community-event-feeds
-DTSTAMP:20261201T015518Z
-DTSTART;TZID=America/Denver:20261124T190000
-DTEND;TZID=America/Denver:20261124T203000
-SUMMARY:Trivia Night
-DESCRIPTION:Public listing\; many Clayton activities require membership or 
- a member guest invitation. Check access at the organizer link before atten
- ding.\n\nhttps://www.claytondenver.com/events/trivia-night-4/
-LOCATION:See organizer listing
-URL:https://www.claytondenver.com/events/trivia-night-4/
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:clayton-thanksgiving-at-halcyon-2026-11-26@denver-community-event-feeds
-DTSTAMP:20261201T015518Z
-DTSTART;TZID=America/Denver:20261126T110000
-DTEND;TZID=America/Denver:20261126T160000
-SUMMARY:Thanksgiving at Halcyon
-DESCRIPTION:Public listing\; many Clayton activities require membership or 
- a member guest invitation. Check access at the organizer link before atten
- ding.\n\nhttps://www.claytondenver.com/events/thanksgiving-at-halcyon/
-LOCATION:See organizer listing
-URL:https://www.claytondenver.com/events/thanksgiving-at-halcyon/
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:clayton-building-better-businesses-1-2026-11-27@denver-community-event-
- feeds
-DTSTAMP:20261201T015518Z
-DTSTART;TZID=America/Denver:20261127T093000
-DTEND;TZID=America/Denver:20261127T110000
-SUMMARY:Building Better Businesses
-DESCRIPTION:Public listing\; many Clayton activities require membership or 
- a member guest invitation. Check access at the organizer link before atten
- ding.\n\nhttps://www.claytondenver.com/events/building-better-businesses-1
- /
-LOCATION:See organizer listing
-URL:https://www.claytondenver.com/events/building-better-businesses-1/
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:clayton-trivia-night-4-2026-12-01@denver-community-event-feeds
-DTSTAMP:20261201T015518Z
+DTSTAMP:20261202T021415Z
 DTSTART;TZID=America/Denver:20261201T190000
 DTEND;TZID=America/Denver:20261201T203000
 SUMMARY:Trivia Night
@@ -238,7 +39,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:clayton-laws-whiskey-dinner-2026-12-02@denver-community-event-feeds
-DTSTAMP:20261201T015518Z
+DTSTAMP:20261202T021415Z
 DTSTART;TZID=America/Denver:20261202T180000
 DTEND;TZID=America/Denver:20261202T200000
 SUMMARY:Laws Whiskey Dinner
@@ -253,7 +54,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:clayton-building-better-businesses-1-2026-12-04@denver-community-event-
  feeds
-DTSTAMP:20261201T015518Z
+DTSTAMP:20261202T021415Z
 DTSTART;TZID=America/Denver:20261204T093000
 DTEND;TZID=America/Denver:20261204T110000
 SUMMARY:Building Better Businesses
@@ -269,7 +70,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:clayton-mingle-glide-waltz-dance-class-2026-12-04@denver-community-even
  t-feeds
-DTSTAMP:20261201T015518Z
+DTSTAMP:20261202T021415Z
 DTSTART;TZID=America/Denver:20261204T183000
 DTEND;TZID=America/Denver:20261204T193000
 SUMMARY:Mingle & Glide: Waltz Dance Class
@@ -285,7 +86,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:clayton-gnat-jewelry-atelier-holiday-soiree-2026-12-05@denver-community
  -event-feeds
-DTSTAMP:20261201T015518Z
+DTSTAMP:20261202T021415Z
 DTSTART;TZID=America/Denver:20261205T200000
 DTEND;TZID=America/Denver:20261205T230000
 SUMMARY:GNAT Jewelry Atelier Holiday Soirée
@@ -302,7 +103,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:clayton-kids-club-you-are-an-artist-book-reading-origami-workshop-2026-
  12-06@denver-community-event-feeds
-DTSTAMP:20261201T015518Z
+DTSTAMP:20261202T021415Z
 DTSTART;TZID=America/Denver:20261206T100000
 DTEND;TZID=America/Denver:20261206T110000
 SUMMARY:Kids Club: You Are An Artist! — Book Reading & Origami Workshop
@@ -319,7 +120,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:clayton-mingle-groove-hustle-dance-class-2026-12-07@denver-community-ev
  ent-feeds
-DTSTAMP:20261201T015518Z
+DTSTAMP:20261202T021415Z
 DTSTART;TZID=America/Denver:20261207T183000
 DTEND;TZID=America/Denver:20261207T193000
 SUMMARY:Mingle & Groove: Hustle Dance Class
@@ -334,7 +135,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:clayton-wine-club-prunotto-2026-12-08@denver-community-event-feeds
-DTSTAMP:20261201T015518Z
+DTSTAMP:20261202T021415Z
 DTSTART;TZID=America/Denver:20261208T180000
 DTEND;TZID=America/Denver:20261208T200000
 SUMMARY:Wine Club: Prunotto
@@ -348,7 +149,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:clayton-trivia-night-4-2026-12-08@denver-community-event-feeds
-DTSTAMP:20261201T015518Z
+DTSTAMP:20261202T021415Z
 DTSTART;TZID=America/Denver:20261208T190000
 DTEND;TZID=America/Denver:20261208T203000
 SUMMARY:Trivia Night
@@ -362,7 +163,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:clayton-clayton-run-club-2026-12-09@denver-community-event-feeds
-DTSTAMP:20261201T015518Z
+DTSTAMP:20261202T021415Z
 DTSTART;TZID=America/Denver:20261209T173000
 DTEND;TZID=America/Denver:20261209T200000
 SUMMARY:Clayton Run Club x Fleet Feet
@@ -376,7 +177,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:clayton-silent-night-sound-bath-2026-12-09@denver-community-event-feeds
-DTSTAMP:20261201T015518Z
+DTSTAMP:20261202T021415Z
 DTSTART;TZID=America/Denver:20261209T180000
 DTEND;TZID=America/Denver:20261209T193000
 SUMMARY:Silent Night Sound Bath
@@ -391,7 +192,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:clayton-building-better-businesses-1-2026-12-11@denver-community-event-
  feeds
-DTSTAMP:20261201T015518Z
+DTSTAMP:20261202T021415Z
 DTSTART;TZID=America/Denver:20261211T093000
 DTEND;TZID=America/Denver:20261211T110000
 SUMMARY:Building Better Businesses
@@ -407,7 +208,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:clayton-santas-family-photos-at-clayton-2026-12-12@denver-community-eve
  nt-feeds
-DTSTAMP:20261201T015518Z
+DTSTAMP:20261202T021415Z
 DTSTART;TZID=America/Denver:20261212T100000
 DTEND;TZID=America/Denver:20261212T130000
 SUMMARY:Santa’s Family Photos at Clayton
@@ -423,7 +224,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:clayton-kids-club-santas-cookies-workshop-2026-12-12@denver-community-e
  vent-feeds
-DTSTAMP:20261201T015518Z
+DTSTAMP:20261202T021415Z
 DTSTART;TZID=America/Denver:20261212T110000
 DTEND;TZID=America/Denver:20261212T120000
 SUMMARY:Kids Club: Santa's Cookies Workshop
@@ -438,7 +239,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:clayton-trivia-night-4-2026-12-15@denver-community-event-feeds
-DTSTAMP:20261201T015518Z
+DTSTAMP:20261202T021415Z
 DTSTART;TZID=America/Denver:20261215T190000
 DTEND;TZID=America/Denver:20261215T203000
 SUMMARY:Trivia Night
@@ -453,7 +254,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:clayton-shaken-stirred-maestro-dobel-2026-12-16@denver-community-event-
  feeds
-DTSTAMP:20261201T015518Z
+DTSTAMP:20261202T021415Z
 DTSTART;TZID=America/Denver:20261216T180000
 DTEND;TZID=America/Denver:20261216T193000
 SUMMARY:Shaken & Stirred: Maestro Dobel
@@ -469,7 +270,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:clayton-clayton-book-club-a-very-merry-mystery-holiday-book-club-annual
  -book-swap-2026-12-17@denver-community-event-feeds
-DTSTAMP:20261201T015518Z
+DTSTAMP:20261202T021415Z
 DTSTART;TZID=America/Denver:20261217T180000
 DTEND;TZID=America/Denver:20261217T200000
 SUMMARY:Clayton Book Club: A Very Merry Mystery: Holiday Book Club & Annual
@@ -487,7 +288,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:clayton-building-better-businesses-1-2026-12-18@denver-community-event-
  feeds
-DTSTAMP:20261201T015518Z
+DTSTAMP:20261202T021415Z
 DTSTART;TZID=America/Denver:20261218T093000
 DTEND;TZID=America/Denver:20261218T110000
 SUMMARY:Building Better Businesses
@@ -502,7 +303,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:clayton-trivia-night-4-2026-12-22@denver-community-event-feeds
-DTSTAMP:20261201T015518Z
+DTSTAMP:20261202T021415Z
 DTSTART;TZID=America/Denver:20261222T190000
 DTEND;TZID=America/Denver:20261222T203000
 SUMMARY:Trivia Night
@@ -517,7 +318,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:clayton-building-better-businesses-1-2026-12-25@denver-community-event-
  feeds
-DTSTAMP:20261201T015518Z
+DTSTAMP:20261202T021415Z
 DTSTART;TZID=America/Denver:20261225T093000
 DTEND;TZID=America/Denver:20261225T110000
 SUMMARY:Building Better Businesses
@@ -532,7 +333,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:clayton-trivia-night-4-2026-12-29@denver-community-event-feeds
-DTSTAMP:20261201T015518Z
+DTSTAMP:20261202T021415Z
 DTSTART;TZID=America/Denver:20261229T190000
 DTEND;TZID=America/Denver:20261229T203000
 SUMMARY:Trivia Night
@@ -547,7 +348,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:clayton-halcyon-midnight-fever-new-years-eve-2026-2026-12-31@denver-com
  munity-event-feeds
-DTSTAMP:20261201T015518Z
+DTSTAMP:20261202T021415Z
 DTSTART;TZID=America/Denver:20261231T210000
 DTEND;TZID=America/Denver:20270101T010000
 SUMMARY:MIDNIGHT FEVER: DENVER NEW YEAR'S EVE PARTY 2026
@@ -564,7 +365,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:clayton-building-better-businesses-1-2027-01-01@denver-community-event-
  feeds
-DTSTAMP:20261201T015518Z
+DTSTAMP:20261202T021415Z
 DTSTART;TZID=America/Denver:20270101T093000
 DTEND;TZID=America/Denver:20270101T110000
 SUMMARY:Building Better Businesses
@@ -579,7 +380,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:clayton-trivia-night-4-2027-01-05@denver-community-event-feeds
-DTSTAMP:20261201T015518Z
+DTSTAMP:20261202T021415Z
 DTSTART;TZID=America/Denver:20270105T190000
 DTEND;TZID=America/Denver:20270105T203000
 SUMMARY:Trivia Night
@@ -594,7 +395,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:clayton-building-better-businesses-1-2027-01-08@denver-community-event-
  feeds
-DTSTAMP:20261201T015518Z
+DTSTAMP:20261202T021415Z
 DTSTART;TZID=America/Denver:20270108T093000
 DTEND;TZID=America/Denver:20270108T110000
 SUMMARY:Building Better Businesses
@@ -609,7 +410,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:clayton-trivia-night-4-2027-01-12@denver-community-event-feeds
-DTSTAMP:20261201T015518Z
+DTSTAMP:20261202T021415Z
 DTSTART;TZID=America/Denver:20270112T190000
 DTEND;TZID=America/Denver:20270112T203000
 SUMMARY:Trivia Night
@@ -624,7 +425,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:clayton-building-better-businesses-1-2027-01-15@denver-community-event-
  feeds
-DTSTAMP:20261201T015518Z
+DTSTAMP:20261202T021415Z
 DTSTART;TZID=America/Denver:20270115T093000
 DTEND;TZID=America/Denver:20270115T110000
 SUMMARY:Building Better Businesses
@@ -639,7 +440,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:clayton-trivia-night-4-2027-01-19@denver-community-event-feeds
-DTSTAMP:20261201T015518Z
+DTSTAMP:20261202T021415Z
 DTSTART;TZID=America/Denver:20270119T190000
 DTEND;TZID=America/Denver:20270119T203000
 SUMMARY:Trivia Night
@@ -654,7 +455,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:clayton-building-better-businesses-1-2027-01-22@denver-community-event-
  feeds
-DTSTAMP:20261201T015518Z
+DTSTAMP:20261202T021415Z
 DTSTART;TZID=America/Denver:20270122T093000
 DTEND;TZID=America/Denver:20270122T110000
 SUMMARY:Building Better Businesses
@@ -669,7 +470,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:clayton-trivia-night-4-2027-01-26@denver-community-event-feeds
-DTSTAMP:20261201T015518Z
+DTSTAMP:20261202T021415Z
 DTSTART;TZID=America/Denver:20270126T190000
 DTEND;TZID=America/Denver:20270126T203000
 SUMMARY:Trivia Night
@@ -684,7 +485,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:clayton-building-better-businesses-1-2027-01-29@denver-community-event-
  feeds
-DTSTAMP:20261201T015518Z
+DTSTAMP:20261202T021415Z
 DTSTART;TZID=America/Denver:20270129T093000
 DTEND;TZID=America/Denver:20270129T110000
 SUMMARY:Building Better Businesses
@@ -699,7 +500,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:clayton-trivia-night-4-2027-02-02@denver-community-event-feeds
-DTSTAMP:20261201T015518Z
+DTSTAMP:20261202T021415Z
 DTSTART;TZID=America/Denver:20270202T190000
 DTEND;TZID=America/Denver:20270202T203000
 SUMMARY:Trivia Night
@@ -714,7 +515,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:clayton-building-better-businesses-1-2027-02-05@denver-community-event-
  feeds
-DTSTAMP:20261201T015518Z
+DTSTAMP:20261202T021415Z
 DTSTART;TZID=America/Denver:20270205T093000
 DTEND;TZID=America/Denver:20270205T110000
 SUMMARY:Building Better Businesses
@@ -729,7 +530,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:clayton-trivia-night-4-2027-02-09@denver-community-event-feeds
-DTSTAMP:20261201T015518Z
+DTSTAMP:20261202T021415Z
 DTSTART;TZID=America/Denver:20270209T190000
 DTEND;TZID=America/Denver:20270209T203000
 SUMMARY:Trivia Night
@@ -744,7 +545,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:clayton-building-better-businesses-1-2027-02-12@denver-community-event-
  feeds
-DTSTAMP:20261201T015518Z
+DTSTAMP:20261202T021415Z
 DTSTART;TZID=America/Denver:20270212T093000
 DTEND;TZID=America/Denver:20270212T110000
 SUMMARY:Building Better Businesses
@@ -759,7 +560,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:clayton-trivia-night-4-2027-02-16@denver-community-event-feeds
-DTSTAMP:20261201T015518Z
+DTSTAMP:20261202T021415Z
 DTSTART;TZID=America/Denver:20270216T190000
 DTEND;TZID=America/Denver:20270216T203000
 SUMMARY:Trivia Night
@@ -774,7 +575,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:clayton-building-better-businesses-1-2027-02-19@denver-community-event-
  feeds
-DTSTAMP:20261201T015518Z
+DTSTAMP:20261202T021415Z
 DTSTART;TZID=America/Denver:20270219T093000
 DTEND;TZID=America/Denver:20270219T110000
 SUMMARY:Building Better Businesses
@@ -789,7 +590,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:clayton-trivia-night-4-2027-02-23@denver-community-event-feeds
-DTSTAMP:20261201T015518Z
+DTSTAMP:20261202T021415Z
 DTSTART;TZID=America/Denver:20270223T190000
 DTEND;TZID=America/Denver:20270223T203000
 SUMMARY:Trivia Night
@@ -804,7 +605,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:clayton-building-better-businesses-1-2027-02-26@denver-community-event-
  feeds
-DTSTAMP:20261201T015518Z
+DTSTAMP:20261202T021415Z
 DTSTART;TZID=America/Denver:20270226T093000
 DTEND;TZID=America/Denver:20270226T110000
 SUMMARY:Building Better Businesses
@@ -814,6 +615,140 @@ DESCRIPTION:Public listing\; many Clayton activities require membership or
  /
 LOCATION:See organizer listing
 URL:https://www.claytondenver.com/events/building-better-businesses-1/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:clayton-trivia-night-4-2027-03-02@denver-community-event-feeds
+DTSTAMP:20261202T021415Z
+DTSTART;TZID=America/Denver:20270302T190000
+DTEND;TZID=America/Denver:20270302T203000
+SUMMARY:Trivia Night
+DESCRIPTION:Public listing\; many Clayton activities require membership or 
+ a member guest invitation. Check access at the organizer link before atten
+ ding.\n\nhttps://www.claytondenver.com/events/trivia-night-4/
+LOCATION:See organizer listing
+URL:https://www.claytondenver.com/events/trivia-night-4/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:clayton-building-better-businesses-1-2027-03-05@denver-community-event-
+ feeds
+DTSTAMP:20261202T021415Z
+DTSTART;TZID=America/Denver:20270305T093000
+DTEND;TZID=America/Denver:20270305T110000
+SUMMARY:Building Better Businesses
+DESCRIPTION:Public listing\; many Clayton activities require membership or 
+ a member guest invitation. Check access at the organizer link before atten
+ ding.\n\nhttps://www.claytondenver.com/events/building-better-businesses-1
+ /
+LOCATION:See organizer listing
+URL:https://www.claytondenver.com/events/building-better-businesses-1/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:clayton-trivia-night-4-2027-03-09@denver-community-event-feeds
+DTSTAMP:20261202T021415Z
+DTSTART;TZID=America/Denver:20270309T190000
+DTEND;TZID=America/Denver:20270309T203000
+SUMMARY:Trivia Night
+DESCRIPTION:Public listing\; many Clayton activities require membership or 
+ a member guest invitation. Check access at the organizer link before atten
+ ding.\n\nhttps://www.claytondenver.com/events/trivia-night-4/
+LOCATION:See organizer listing
+URL:https://www.claytondenver.com/events/trivia-night-4/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:clayton-building-better-businesses-1-2027-03-12@denver-community-event-
+ feeds
+DTSTAMP:20261202T021415Z
+DTSTART;TZID=America/Denver:20270312T093000
+DTEND;TZID=America/Denver:20270312T110000
+SUMMARY:Building Better Businesses
+DESCRIPTION:Public listing\; many Clayton activities require membership or 
+ a member guest invitation. Check access at the organizer link before atten
+ ding.\n\nhttps://www.claytondenver.com/events/building-better-businesses-1
+ /
+LOCATION:See organizer listing
+URL:https://www.claytondenver.com/events/building-better-businesses-1/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:clayton-trivia-night-4-2027-03-16@denver-community-event-feeds
+DTSTAMP:20261202T021415Z
+DTSTART;TZID=America/Denver:20270316T190000
+DTEND;TZID=America/Denver:20270316T203000
+SUMMARY:Trivia Night
+DESCRIPTION:Public listing\; many Clayton activities require membership or 
+ a member guest invitation. Check access at the organizer link before atten
+ ding.\n\nhttps://www.claytondenver.com/events/trivia-night-4/
+LOCATION:See organizer listing
+URL:https://www.claytondenver.com/events/trivia-night-4/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:clayton-building-better-businesses-1-2027-03-19@denver-community-event-
+ feeds
+DTSTAMP:20261202T021415Z
+DTSTART;TZID=America/Denver:20270319T093000
+DTEND;TZID=America/Denver:20270319T110000
+SUMMARY:Building Better Businesses
+DESCRIPTION:Public listing\; many Clayton activities require membership or 
+ a member guest invitation. Check access at the organizer link before atten
+ ding.\n\nhttps://www.claytondenver.com/events/building-better-businesses-1
+ /
+LOCATION:See organizer listing
+URL:https://www.claytondenver.com/events/building-better-businesses-1/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:clayton-trivia-night-4-2027-03-23@denver-community-event-feeds
+DTSTAMP:20261202T021415Z
+DTSTART;TZID=America/Denver:20270323T190000
+DTEND;TZID=America/Denver:20270323T203000
+SUMMARY:Trivia Night
+DESCRIPTION:Public listing\; many Clayton activities require membership or 
+ a member guest invitation. Check access at the organizer link before atten
+ ding.\n\nhttps://www.claytondenver.com/events/trivia-night-4/
+LOCATION:See organizer listing
+URL:https://www.claytondenver.com/events/trivia-night-4/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:clayton-building-better-businesses-1-2027-03-26@denver-community-event-
+ feeds
+DTSTAMP:20261202T021415Z
+DTSTART;TZID=America/Denver:20270326T093000
+DTEND;TZID=America/Denver:20270326T110000
+SUMMARY:Building Better Businesses
+DESCRIPTION:Public listing\; many Clayton activities require membership or 
+ a member guest invitation. Check access at the organizer link before atten
+ ding.\n\nhttps://www.claytondenver.com/events/building-better-businesses-1
+ /
+LOCATION:See organizer listing
+URL:https://www.claytondenver.com/events/building-better-businesses-1/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:clayton-trivia-night-4-2027-03-30@denver-community-event-feeds
+DTSTAMP:20261202T021415Z
+DTSTART;TZID=America/Denver:20270330T190000
+DTEND;TZID=America/Denver:20270330T203000
+SUMMARY:Trivia Night
+DESCRIPTION:Public listing\; many Clayton activities require membership or 
+ a member guest invitation. Check access at the organizer link before atten
+ ding.\n\nhttps://www.claytondenver.com/events/trivia-night-4/
+LOCATION:See organizer listing
+URL:https://www.claytondenver.com/events/trivia-night-4/
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
