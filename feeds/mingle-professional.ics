@@ -26,7 +26,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:mingle-80e9135f-48c3-464c-8f71-b77fe41c0b0a@denver-community-event-feed
  s
-DTSTAMP:20261208T181503Z
+DTSTAMP:20261209T034522Z
 DTSTART;TZID=America/Denver:20261210T090000
 DTEND;TZID=America/Denver:20261210T170000
 SUMMARY:Professional Club Coworking Together Day (BALLPARK)
@@ -59,7 +59,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mingle-eadeda3c-e903-4ab3-a9a6-ac7f395d8f25@denver-community-event-feed
  s
-DTSTAMP:20261208T181503Z
+DTSTAMP:20261209T034522Z
 DTSTART;TZID=America/Denver:20261210T180000
 DTEND;TZID=America/Denver:20261210T210000
 SUMMARY:RESCHEDULED Break into Tech Sales: Career Pivot Workshop (BALLPARK)
@@ -180,7 +180,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mingle-0b174fca-4730-418f-a7a0-833a30726e28@denver-community-event-feed
  s
-DTSTAMP:20261208T181503Z
+DTSTAMP:20261209T034522Z
 DTSTART;TZID=America/Denver:20261214T180000
 DTEND;TZID=America/Denver:20261214T203000
 SUMMARY:Networking Night: Freelancers at Adventure Time Bar (BAKER)
@@ -214,7 +214,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mingle-a0ceed0d-72cd-439c-b6e6-e5f84906bfd6@denver-community-event-feed
  s
-DTSTAMP:20261208T181503Z
+DTSTAMP:20261209T034522Z
 DTSTART;TZID=America/Denver:20261217T180000
 DTEND;TZID=America/Denver:20261217T210000
 SUMMARY:Let's Do Podcast x Mingle: Entrepreneur Social + Open Mic (SANTA FE
@@ -235,12 +235,11 @@ DESCRIPTION:Price: Free\n\nFounders\, builders and creators: meet your peop
   is optional: share if you want\, or just come listen. Sign up at the door
  . Let's Do Podcast will record the talks and send each speaker a polished 
  clip to keep and share.\n8:30 – Wrap up and swap contacts with the peopl
- e you wanted to talk to.\n\nCome solo or bring a friend who's building som
- ething. Your Mingle host will introduce you around.\n\nHosted by Let's Do 
- Podcast and Mingle Denver's Professional Club.\n\nRSVP or application may 
- be required. Calendar listing does not register you.\n\nhttps://mingledenv
- er.com/events/let-s-do-podcast-x-mingle-entrepreneur-social-plus-open-mic-
- a0ceed0d
+ e you wanted to talk to.\n\nYour Mingle host will introduce you around.\n\
+ nHosted by Let's Do Podcast and Mingle Denver's Professional Club.\n\nRSVP
+  or application may be required. Calendar listing does not register you.\n
+ \nhttps://mingledenver.com/events/let-s-do-podcast-x-mingle-entrepreneur-s
+ ocial-plus-open-mic-a0ceed0d
 LOCATION:Battery 621\, 621 Kalamath St (main floor)\, Denver\, Other
 URL:https://mingledenver.com/events/let-s-do-podcast-x-mingle-entrepreneur-
  social-plus-open-mic-a0ceed0d
@@ -250,7 +249,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mingle-aded0eec-1887-4e6c-92a0-33d5449a0cb2@denver-community-event-feed
  s
-DTSTAMP:20261208T181503Z
+DTSTAMP:20261209T034522Z
 DTSTART;TZID=America/Denver:20270104T180000
 DTEND;TZID=America/Denver:20270104T210000
 SUMMARY:AI Step by Step Workshop 1: Business Process Audit (EAST COLFAX)
@@ -296,7 +295,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mingle-7b14ce1c-3d39-420d-be22-0db34422b395@denver-community-event-feed
  s
-DTSTAMP:20261208T181503Z
+DTSTAMP:20261209T034522Z
 DTSTART;TZID=America/Denver:20270107T180000
 DTEND;TZID=America/Denver:20270107T200000
 SUMMARY:Professional Club Networking at River North Brewery (GLOBEVILLE)
@@ -322,7 +321,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mingle-c024abfc-b396-4cb8-9323-5bc51098764a@denver-community-event-feed
  s
-DTSTAMP:20261208T181503Z
+DTSTAMP:20261209T034522Z
 DTSTART;TZID=America/Denver:20270111T180000
 DTEND;TZID=America/Denver:20270111T210000
 SUMMARY:AI Step by Step Workshop 2: Outbound Sales Agents (EAST COLFAX)
@@ -370,7 +369,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mingle-1089f89a-d5f6-490e-b686-b16c64f0674e@denver-community-event-feed
  s
-DTSTAMP:20261208T181503Z
+DTSTAMP:20261209T034522Z
 DTSTART;TZID=America/Denver:20270113T120000
 DTEND;TZID=America/Denver:20270113T140000
 SUMMARY:Lunch & Learn: CEO Group at Brews N Birdies (BALLPARK)
@@ -397,7 +396,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mingle-d15ff0a4-f7ef-4303-b6ac-3ab1599ae436@denver-community-event-feed
  s
-DTSTAMP:20261208T181503Z
+DTSTAMP:20261209T034522Z
 DTSTART;TZID=America/Denver:20270113T180000
 DTEND;TZID=America/Denver:20270113T200000
 SUMMARY:IT & Tech Networking Night at River North Brewery (RiNo)
@@ -423,7 +422,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mingle-5398f1c8-aaef-464d-b621-0eea22316cff@denver-community-event-feed
  s
-DTSTAMP:20261208T181503Z
+DTSTAMP:20261209T034522Z
 DTSTART;TZID=America/Denver:20270114T180000
 DTEND;TZID=America/Denver:20270114T193000
 SUMMARY:What's Happening with Real Estate in Denver: Q&A with Living Colora
@@ -471,7 +470,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mingle-9dee84c0-8d41-4d49-b9d4-eecf5eea570e@denver-community-event-feed
  s
-DTSTAMP:20261208T181503Z
+DTSTAMP:20261209T034522Z
 DTSTART;TZID=America/Denver:20270114T190000
 DTEND;TZID=America/Denver:20270114T210000
 SUMMARY:Small Business Owners: 2027 Planning Night at The Process (Apply to
@@ -501,7 +500,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mingle-51c3b26c-b50d-476b-8bf3-c7319790870b@denver-community-event-feed
  s
-DTSTAMP:20261208T181503Z
+DTSTAMP:20261209T034522Z
 DTSTART;TZID=America/Denver:20270125T083000
 DTEND;TZID=America/Denver:20270125T100000
 SUMMARY:Women CEOs Coffee & Networking | CWCC x Mingle Denver (LODO)
@@ -526,7 +525,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mingle-33fe651c-8c63-432e-8d6c-77fbe263e0a6@denver-community-event-feed
  s
-DTSTAMP:20261208T181503Z
+DTSTAMP:20261209T034522Z
 DTSTART;TZID=America/Denver:20270125T180000
 DTEND;TZID=America/Denver:20270125T210000
 SUMMARY:AI Step by Step Workshop 3: Marketing at Scale (EAST COLFAX)
@@ -571,7 +570,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mingle-fd5ba5c7-39a3-4aa5-9943-a6cf54dd6e72@denver-community-event-feed
  s
-DTSTAMP:20261208T181503Z
+DTSTAMP:20261209T034522Z
 DTSTART;TZID=America/Denver:20270127T190000
 DTEND;TZID=America/Denver:20270127T203000
 SUMMARY:Group Guitar Lesson: Learn 2 Songs with Rhythm and Brews (RiNo)
@@ -594,8 +593,8 @@ DESCRIPTION:Price: $25\n\n🎸 Pick up a guitar\, learn two songs and meet
  nts who are eager to share what they know with the people sitting next to 
  them!\n\nTwice a year we host a live showcase where you can perform\, chee
  r on your peers\, and celebrate the progress you've made. You can perform 
- solo or with a group!\n\n21+\, ID at the door. Coming solo is completely n
- ormal. Most people do!\n\nRSVP or application may be required. Calendar li
+ solo or with a group!\n\n21+\, ID at the door. Our host will greet you and
+  introduce you around.\n\nRSVP or application may be required. Calendar li
  sting does not register you.\n\nhttps://mingledenver.com/events/group-guit
  ar-lesson-learn-2-songs-with-rhythm-and-brews-rino-fd5ba5c7
 LOCATION:RiNo Taproom (location shared with confirmed guests)\, RiNo
@@ -607,7 +606,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mingle-12492690-4522-4c2a-8363-b3c66538807e@denver-community-event-feed
  s
-DTSTAMP:20261208T181503Z
+DTSTAMP:20261209T034522Z
 DTSTART;TZID=America/Denver:20270128T180000
 DTEND;TZID=America/Denver:20270128T200000
 SUMMARY:Networking Night: eCommerce at Industrious (LOHI)
@@ -688,7 +687,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mingle-83b47570-9e9e-4390-bc58-1b7b0bd36a02@denver-community-event-feed
  s
-DTSTAMP:20261208T181503Z
+DTSTAMP:20261209T034522Z
 DTSTART;TZID=America/Denver:20270204T180000
 DTEND;TZID=America/Denver:20270204T200000
 SUMMARY:Professional Club Networking at River North Brewery (RiNo)
@@ -713,7 +712,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mingle-bfdf0d47-8e22-46c5-90df-6c8a80edecd3@denver-community-event-feed
  s
-DTSTAMP:20261208T181503Z
+DTSTAMP:20261209T034522Z
 DTSTART;TZID=America/Denver:20270208T180000
 DTEND;TZID=America/Denver:20270208T203000
 SUMMARY:Professional Networking Happy Hour at Hotel Teatro (DOWNTOWN)
@@ -745,9 +744,35 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:mingle-e415b9d6-d236-4385-82e8-608bbc655102@denver-community-event-feed
+ s
+DTSTAMP:20261209T034522Z
+DTSTART;TZID=America/Denver:20270211T180000
+DTEND;TZID=America/Denver:20270211T210000
+SUMMARY:Charcuterie + Cocktails: Pre-Valentine's Singles Night with Denver 
+ Cooking Classes (WEST DENVER)
+DESCRIPTION:Price: $165\n\n🧀 Build a charcuterie board and meet Denver s
+ ingles! Join Mingle Denver Singles for a hands-on Charcuterie + Cocktails 
+ class with Chef Sarah of Denver Cooking Classes\, just in time for Valenti
+ ne's.\n\n🗓️ Thursday\, February 11\n⏱️ 6:00 – 9:00 PM\n📍 Den
+ ver Cooking Classes\, 5045 W 1st Ave\, Denver (plenty of parking)\n🎟️
+  $165 per person · capped at 50 guests\n\nWHAT'S INCLUDED\n🧀 A hands-o
+ n charcuterie class with Chef Sarah\n🍸 A cocktail is included (more det
+ ails to come)\n👋 A Mingle host to introduce you around\n\n21+\, ID at t
+ he door. Our host will greet you and introduce you around.\n\nRSVP or appl
+ ication may be required. Calendar listing does not register you.\n\nhttps:
+ //mingledenver.com/events/charcuterie-plus-cocktails-pre-valentine-s-singl
+ es-night-wit-e415b9d6
+LOCATION:Denver Cooking Classes\, 5045 W 1st Ave\, Denver\, Other
+URL:https://mingledenver.com/events/charcuterie-plus-cocktails-pre-valentin
+ e-s-singles-night-wit-e415b9d6
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:mingle-3a1ed1b0-9896-4c29-8f57-a898d51f7602@denver-community-event-feed
  s
-DTSTAMP:20261208T181503Z
+DTSTAMP:20261209T034522Z
 DTSTART;TZID=America/Denver:20270211T180000
 DTEND;TZID=America/Denver:20270211T200000
 SUMMARY:Professional Club Networking at Candy Factory Coworking (DOWNTOWN)
@@ -777,35 +802,9 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:mingle-e415b9d6-d236-4385-82e8-608bbc655102@denver-community-event-feed
- s
-DTSTAMP:20261208T181503Z
-DTSTART;TZID=America/Denver:20270211T180000
-DTEND;TZID=America/Denver:20270211T210000
-SUMMARY:Charcuterie + Cocktails: Pre-Valentine's Singles Night with Denver 
- Cooking Classes (WEST DENVER)
-DESCRIPTION:Price: $165\n\n🧀 Build a charcuterie board and meet Denver s
- ingles! Join Mingle Denver Singles for a hands-on Charcuterie + Cocktails 
- class with Chef Sarah of Denver Cooking Classes\, just in time for Valenti
- ne's.\n\n🗓️ Thursday\, February 11\n⏱️ 6:00 – 9:00 PM\n📍 Den
- ver Cooking Classes\, 5045 W 1st Ave\, Denver (plenty of parking)\n🎟️
-  $165 per person · capped at 50 guests\n\nWHAT'S INCLUDED\n🧀 A hands-o
- n charcuterie class with Chef Sarah\n🍸 A cocktail is included (more det
- ails to come)\n👋 A Mingle host to introduce you around\, so coming solo
-  is easy\n\n21+\, ID at the door. Coming solo is completely normal. Most p
- eople do!\n\nRSVP or application may be required. Calendar listing does no
- t register you.\n\nhttps://mingledenver.com/events/charcuterie-plus-cockta
- ils-pre-valentine-s-singles-night-wit-e415b9d6
-LOCATION:Denver Cooking Classes\, 5045 W 1st Ave\, Denver\, Other
-URL:https://mingledenver.com/events/charcuterie-plus-cocktails-pre-valentin
- e-s-singles-night-wit-e415b9d6
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:mingle-737545e2-d988-456b-8409-1041bfc9981f@denver-community-event-feed
  s
-DTSTAMP:20261208T181503Z
+DTSTAMP:20261209T034522Z
 DTSTART;TZID=America/Denver:20270308T180000
 DTEND;TZID=America/Denver:20270308T203000
 SUMMARY:Professional Networking Happy Hour at Hotel Teatro (DOWNTOWN)
@@ -839,7 +838,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mingle-726b2ff7-f4c1-4ddc-8446-f2c946e8b96c@denver-community-event-feed
  s
-DTSTAMP:20261208T181503Z
+DTSTAMP:20261209T034522Z
 DTSTART;TZID=America/Denver:20270412T180000
 DTEND;TZID=America/Denver:20270412T203000
 SUMMARY:Professional Networking Happy Hour at Hotel Teatro (DOWNTOWN)
@@ -873,7 +872,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mingle-6e2b343a-7d05-456e-87f3-f470528b8cc2@denver-community-event-feed
  s
-DTSTAMP:20261208T181503Z
+DTSTAMP:20261209T034522Z
 DTSTART;TZID=America/Denver:20270510T180000
 DTEND;TZID=America/Denver:20270510T203000
 SUMMARY:Professional Networking Happy Hour at Hotel Teatro (DOWNTOWN)
@@ -907,7 +906,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mingle-037f22ae-889d-4ef8-9052-9caeff2e107c@denver-community-event-feed
  s
-DTSTAMP:20261208T181503Z
+DTSTAMP:20261209T034522Z
 DTSTART;TZID=America/Denver:20270614T180000
 DTEND;TZID=America/Denver:20270614T203000
 SUMMARY:Professional Networking Happy Hour at Hotel Teatro (DOWNTOWN)
