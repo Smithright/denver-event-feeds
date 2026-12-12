@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:archipelago-4373891@denver-community-event-feeds
-DTSTAMP:20261211T091218Z
+DTSTAMP:20261212T055050Z
 DTSTART:20261216T003000Z
 DTEND:20261216T020000Z
 LAST-MODIFIED:20261122T165557Z
@@ -45,7 +45,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:archipelago-4373912@denver-community-event-feeds
-DTSTAMP:20261211T091218Z
+DTSTAMP:20261212T055050Z
 DTSTART:20261216T013000Z
 DTEND:20261216T033000Z
 LAST-MODIFIED:20261122T165507Z
@@ -82,7 +82,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:archipelago-4364210@denver-community-event-feeds
-DTSTAMP:20261211T091218Z
+DTSTAMP:20261212T055050Z
 DTSTART:20261216T193000Z
 DTEND:20261216T213000Z
 LAST-MODIFIED:20261208T170823Z
@@ -133,7 +133,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:archipelago-4344911@denver-community-event-feeds
-DTSTAMP:20261211T091218Z
+DTSTAMP:20261212T055050Z
 DTSTART:20261218T020000Z
 DTEND:20261218T040000Z
 LAST-MODIFIED:20261207T232936Z
@@ -167,7 +167,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:archipelago-4344914@denver-community-event-feeds
-DTSTAMP:20261211T091218Z
+DTSTAMP:20261212T055050Z
 DTSTART:20261218T020000Z
 DTEND:20261218T040000Z
 LAST-MODIFIED:20261209T092431Z
@@ -200,8 +200,33 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:archipelago-4421911@denver-community-event-feeds
+DTSTAMP:20261212T055050Z
+DTSTART:20261221T020000Z
+DTEND:20261221T050000Z
+LAST-MODIFIED:20261211T220231Z
+SUMMARY:Girls Who Do It All Monthly Social
+DESCRIPTION:Event Type: Wellness/Social\nOpen To: Members & Ticketed Guests
+ \nTickets: Free for the first 5 members\, $20 for guests\n\nPurchase Ticke
+ ts Here: https://bumble.com/bff/invite/5404117e-f6d3-4c28-ac60-2d573b9e73e
+ 2\n\nThe Girls Who Do It All Monthly Social is a welcoming\, activity-base
+ d gathering created to help women connect naturally and build genuine frie
+ ndships in Denver. \n\nEach month will feature a different themed experien
+ ce—from creative activities and games to wellness\, food\, and seasonal 
+ celebrations—so there is always something new to look forward to. \n\nGu
+ ests will walk away with new connections\, shared memories\, and a communi
+ ty of women to continue exploring the city and doing life with.\n\nInstruc
+ tor: Cass CdeBaca\n\nCheck registration for access and pricing.\n\nPublicl
+ y listed\; guest eligibility and registration requirements vary. This is n
+ ot an RSVP.\n\nhttps://share.fitdegree.com/?r=4421911
+LOCATION:The Attic - Archipelago | 2345 7th Street
+URL:https://share.fitdegree.com/?r=4421911
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:archipelago-4367180@denver-community-event-feeds
-DTSTAMP:20261211T091218Z
+DTSTAMP:20261212T055050Z
 DTSTART:20261230T193000Z
 DTEND:20261230T213000Z
 LAST-MODIFIED:20261104T000130Z
@@ -252,7 +277,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:archipelago-4197653@denver-community-event-feeds
-DTSTAMP:20261211T091218Z
+DTSTAMP:20261212T055050Z
 DTSTART:20270103T200000Z
 DTEND:20270103T213000Z
 LAST-MODIFIED:20260720T223956Z
@@ -282,7 +307,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:archipelago-4360585@denver-community-event-feeds
-DTSTAMP:20261211T091218Z
+DTSTAMP:20261212T055050Z
 DTSTART:20270106T193000Z
 DTEND:20270106T213000Z
 LAST-MODIFIED:20261030T174452Z
@@ -333,7 +358,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:archipelago-4369956@denver-community-event-feeds
-DTSTAMP:20261211T091218Z
+DTSTAMP:20261212T055050Z
 DTSTART:20270110T010000Z
 DTEND:20270110T050000Z
 LAST-MODIFIED:20261123T230059Z
@@ -413,7 +438,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:archipelago-4360586@denver-community-event-feeds
-DTSTAMP:20261211T091218Z
+DTSTAMP:20261212T055050Z
 DTSTART:20270113T193000Z
 DTEND:20270113T213000Z
 LAST-MODIFIED:20261116T152404Z
@@ -464,7 +489,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:archipelago-4197286@denver-community-event-feeds
-DTSTAMP:20261211T091218Z
+DTSTAMP:20261212T055050Z
 DTSTART:20270114T010000Z
 DTEND:20270114T041500Z
 LAST-MODIFIED:20261011T022657Z
@@ -508,7 +533,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:archipelago-4360575@denver-community-event-feeds
-DTSTAMP:20261211T091218Z
+DTSTAMP:20261212T055050Z
 DTSTART:20270114T173000Z
 DTEND:20270114T193000Z
 LAST-MODIFIED:20261116T152541Z
@@ -574,7 +599,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:archipelago-4373918@denver-community-event-feeds
-DTSTAMP:20261211T091218Z
+DTSTAMP:20261212T055050Z
 DTSTART:20270115T013000Z
 DTEND:20270115T033000Z
 LAST-MODIFIED:20261116T152605Z
@@ -611,7 +636,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:archipelago-4197654@denver-community-event-feeds
-DTSTAMP:20261211T091218Z
+DTSTAMP:20261212T055050Z
 DTSTART:20270117T200000Z
 DTEND:20270117T213000Z
 LAST-MODIFIED:20260720T224345Z
@@ -642,7 +667,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:archipelago-4360587@denver-community-event-feeds
-DTSTAMP:20261211T091218Z
+DTSTAMP:20261212T055050Z
 DTSTART:20270120T193000Z
 DTEND:20270120T213000Z
 LAST-MODIFIED:20261030T174452Z
@@ -693,7 +718,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:archipelago-4360588@denver-community-event-feeds
-DTSTAMP:20261211T091218Z
+DTSTAMP:20261212T055050Z
 DTSTART:20270127T193000Z
 DTEND:20270127T213000Z
 LAST-MODIFIED:20261030T174452Z
@@ -744,7 +769,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:archipelago-4384193@denver-community-event-feeds
-DTSTAMP:20261211T091218Z
+DTSTAMP:20261212T055050Z
 DTSTART:20270128T180000Z
 DTEND:20270128T200000Z
 LAST-MODIFIED:20261116T165401Z
@@ -781,7 +806,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:archipelago-4421747@denver-community-event-feeds
-DTSTAMP:20261211T091218Z
+DTSTAMP:20261212T055050Z
 DTSTART:20270129T020000Z
 DTEND:20270129T050000Z
 LAST-MODIFIED:20261211T003342Z
@@ -811,7 +836,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:archipelago-4421749@denver-community-event-feeds
-DTSTAMP:20261211T091218Z
+DTSTAMP:20261212T055050Z
 DTSTART:20270129T020000Z
 DTEND:20270129T050000Z
 LAST-MODIFIED:20261211T003428Z
@@ -840,7 +865,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:archipelago-4197538@denver-community-event-feeds
-DTSTAMP:20261211T091218Z
+DTSTAMP:20261212T055050Z
 DTSTART:20270207T200000Z
 DTEND:20270207T213000Z
 LAST-MODIFIED:20260720T191654Z
@@ -872,7 +897,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:archipelago-4340804@denver-community-event-feeds
-DTSTAMP:20261211T091218Z
+DTSTAMP:20261212T055050Z
 DTSTART:20270214T010000Z
 DTEND:20270214T050000Z
 LAST-MODIFIED:20261123T230236Z
@@ -952,7 +977,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:archipelago-4384315@denver-community-event-feeds
-DTSTAMP:20261211T091218Z
+DTSTAMP:20261212T055050Z
 DTSTART:20270219T020000Z
 DTEND:20270219T040000Z
 LAST-MODIFIED:20261116T184851Z
@@ -979,7 +1004,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:archipelago-4384316@denver-community-event-feeds
-DTSTAMP:20261211T091218Z
+DTSTAMP:20261212T055050Z
 DTSTART:20270219T020000Z
 DTEND:20270219T040000Z
 LAST-MODIFIED:20261116T184938Z
@@ -1007,7 +1032,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:archipelago-4384325@denver-community-event-feeds
-DTSTAMP:20261211T091218Z
+DTSTAMP:20261212T055050Z
 DTSTART:20270220T020000Z
 DTEND:20270220T050000Z
 LAST-MODIFIED:20261116T193307Z
@@ -1045,7 +1070,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:archipelago-4197553@denver-community-event-feeds
-DTSTAMP:20261211T091218Z
+DTSTAMP:20261212T055050Z
 DTSTART:20270221T200000Z
 DTEND:20270221T213000Z
 LAST-MODIFIED:20260720T192229Z
@@ -1074,8 +1099,58 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:archipelago-4421910@denver-community-event-feeds
+DTSTAMP:20261212T055050Z
+DTSTART:20270226T013000Z
+DTEND:20270226T033000Z
+LAST-MODIFIED:20261211T183815Z
+SUMMARY:Open Mic: A night to share bravely + connect deeply
+DESCRIPTION:Event Type: Social\nOpen To: Members & Ticketed Guests\nTickets
+ : Free for Members\, $20 for Guests\n\nhttps://www.eventbrite.com/e/open-m
+ ic-a-night-to-share-bravely-connect-deeply-tickets-2003715278336?aff=oddtd
+ tcreator\n\nABOUT THE EVENT:\n\nAn in-person open mic experience for coura
+ geous humans to share creative work\, connect\, build community\, receive\
+ , support\, and celebrate.\n\nLiberation Studio and Brave Enough present a
+  casual\, fun night celebrating creative expression\, courage\, culture\, 
+ identity\, and all the things that make us human. If you’ve got somethin
+ g to share\, the spotlight is yours.\n\nBring a song\, story\, poem\, come
+ dy\, dance\, family tradition\, cultural ritual\, work in progress\, hidde
+ n talent\, or something else...passed down to you or dreamed up yesterday.
+  Bring your roots\, history\, tender and meaningful things\, and things th
+ at make you laugh. Share something you’ve practiced for years or try som
+ ething for the first time.\n\nThere’s room for depth and play\, vulnerab
+ ility and celebration\, the sacred and the silly. We don’t know all the 
+ experiences that have shaped one another\, what we carry from our families
+  and cultures\, or which parts of our identities rarely get a voice. This 
+ is a space to bring those forward.\n\nYou don’t need to be polished or p
+ erformance ready. Come practice being seen and heard\, play\, experiment\,
+  take a risk\, be a little awkward\, and try something before you feel com
+ pletely ready. If stepping up to the mic feels like a new edge\, you belon
+ g here.\n\nWould you like to be a contributor and share on stage? If so\, 
+ first register here as a "contributor" on Eventbrite. Then\, sign up here 
+ by 11/20/26 and aim for around five minutes so there’s room for as many 
+ shares as possible.\n\nThe evening will be acoustic\; you’re welcome to 
+ bring your own instrument.\n\nCome to share\, witness\, play\, or practice
+  taking up a little more space. If the stage isn’t calling you\, your en
+ couragement\, curiosity\, energy\, and presence are just as much a part of
+  the evening.\n\n___\n\nYour facilitators: Zannah Campora and Leigh Orne\n
+ \nLeigh Orne is a celebration guide\, creativity coach\, and hype woman wh
+ ose work centers connection: to self\, to others\, and to what wants to be
+  born through you. She creates spaces that are playful\, intentional\, and
+  deeply human.\n\nZannah Campora is a seasoned social entrepreneur who cre
+ ates opportunities for connection & community that nurture inner and colle
+ ctive liberation\, human-centric placemaking\, conscious business\, and co
+ llaboration.\n\nInstructor: Leigh Orne & Zannah Campora\n\nPayment may be 
+ required.\n\nPublicly listed\; guest eligibility and registration requirem
+ ents vary. This is not an RSVP.\n\nhttps://share.fitdegree.com/?r=4421910
+LOCATION:The Attic - Archipelago | 2345 7th Street
+URL:https://share.fitdegree.com/?r=4421910
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:archipelago-4384340@denver-community-event-feeds
-DTSTAMP:20261211T091218Z
+DTSTAMP:20261212T055050Z
 DTSTART:20270326T010000Z
 DTEND:20270326T030000Z
 LAST-MODIFIED:20261210T213128Z
@@ -1109,7 +1184,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:archipelago-4384342@denver-community-event-feeds
-DTSTAMP:20261211T091218Z
+DTSTAMP:20261212T055050Z
 DTSTART:20270326T010000Z
 DTEND:20270326T030000Z
 LAST-MODIFIED:20261210T213142Z
@@ -1143,7 +1218,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:archipelago-4384344@denver-community-event-feeds
-DTSTAMP:20261211T091218Z
+DTSTAMP:20261212T055050Z
 DTSTART:20270327T010000Z
 DTEND:20270327T040000Z
 LAST-MODIFIED:20261116T193320Z
