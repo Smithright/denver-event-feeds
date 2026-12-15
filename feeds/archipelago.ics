@@ -25,10 +25,10 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:archipelago-4373891@denver-community-event-feeds
-DTSTAMP:20261214T074854Z
+DTSTAMP:20261215T100151Z
 DTSTART:20261216T003000Z
 DTEND:20261216T020000Z
-LAST-MODIFIED:20261122T165557Z
+LAST-MODIFIED:20261215T010021Z
 SUMMARY:Gift Wrapping Happy Hour 
 DESCRIPTION:Event Type: Social\nOpen To: Members & Guests\nTickets: Free fo
  r Members & Guests\, Come hang!\n\nABOUT THE EVENT:\n\nWe've officially pu
@@ -45,10 +45,10 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:archipelago-4373912@denver-community-event-feeds
-DTSTAMP:20261214T074854Z
+DTSTAMP:20261215T100151Z
 DTSTART:20261216T013000Z
 DTEND:20261216T033000Z
-LAST-MODIFIED:20261122T165507Z
+LAST-MODIFIED:20261215T020019Z
 SUMMARY:Archipelago Community Project
 DESCRIPTION:Event Type: Community Wellness/Social\nOpen To: Members Only (t
  his includes tenants\, members\, community ambassadors\, and past members 
@@ -82,7 +82,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:archipelago-4364210@denver-community-event-feeds
-DTSTAMP:20261214T074854Z
+DTSTAMP:20261215T100151Z
 DTSTART:20261216T193000Z
 DTEND:20261216T213000Z
 LAST-MODIFIED:20261208T170823Z
@@ -133,7 +133,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:archipelago-4344911@denver-community-event-feeds
-DTSTAMP:20261214T074854Z
+DTSTAMP:20261215T100151Z
 DTSTART:20261218T020000Z
 DTEND:20261218T040000Z
 LAST-MODIFIED:20261207T232936Z
@@ -167,7 +167,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:archipelago-4344914@denver-community-event-feeds
-DTSTAMP:20261214T074854Z
+DTSTAMP:20261215T100151Z
 DTSTART:20261218T020000Z
 DTEND:20261218T040000Z
 LAST-MODIFIED:20261209T092431Z
@@ -201,7 +201,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:archipelago-4421911@denver-community-event-feeds
-DTSTAMP:20261214T074854Z
+DTSTAMP:20261215T100151Z
 DTSTART:20261221T020000Z
 DTEND:20261221T050000Z
 LAST-MODIFIED:20261211T220231Z
@@ -226,7 +226,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:archipelago-4367180@denver-community-event-feeds
-DTSTAMP:20261214T074854Z
+DTSTAMP:20261215T100151Z
 DTSTART:20261230T193000Z
 DTEND:20261230T213000Z
 LAST-MODIFIED:20261104T000130Z
@@ -277,7 +277,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:archipelago-4197653@denver-community-event-feeds
-DTSTAMP:20261214T074854Z
+DTSTAMP:20261215T100151Z
 DTSTART:20270103T200000Z
 DTEND:20270103T213000Z
 LAST-MODIFIED:20260720T223956Z
@@ -307,7 +307,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:archipelago-4360585@denver-community-event-feeds
-DTSTAMP:20261214T074854Z
+DTSTAMP:20261215T100151Z
 DTSTART:20270106T193000Z
 DTEND:20270106T213000Z
 LAST-MODIFIED:20261030T174452Z
@@ -358,7 +358,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:archipelago-4369956@denver-community-event-feeds
-DTSTAMP:20261214T074854Z
+DTSTAMP:20261215T100151Z
 DTSTART:20270110T010000Z
 DTEND:20270110T050000Z
 LAST-MODIFIED:20261123T230059Z
@@ -438,7 +438,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:archipelago-4360586@denver-community-event-feeds
-DTSTAMP:20261214T074854Z
+DTSTAMP:20261215T100151Z
 DTSTART:20270113T193000Z
 DTEND:20270113T213000Z
 LAST-MODIFIED:20261116T152404Z
@@ -489,7 +489,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:archipelago-4197286@denver-community-event-feeds
-DTSTAMP:20261214T074854Z
+DTSTAMP:20261215T100151Z
 DTSTART:20270114T010000Z
 DTEND:20270114T041500Z
 LAST-MODIFIED:20261011T022657Z
@@ -533,7 +533,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:archipelago-4360575@denver-community-event-feeds
-DTSTAMP:20261214T074854Z
+DTSTAMP:20261215T100151Z
 DTSTART:20270114T173000Z
 DTEND:20270114T193000Z
 LAST-MODIFIED:20261116T152541Z
@@ -599,7 +599,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:archipelago-4373918@denver-community-event-feeds
-DTSTAMP:20261214T074854Z
+DTSTAMP:20261215T100151Z
 DTSTART:20270115T013000Z
 DTEND:20270115T033000Z
 LAST-MODIFIED:20261116T152605Z
@@ -635,8 +635,33 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:archipelago-4425348@denver-community-event-feeds
+DTSTAMP:20261215T100151Z
+DTSTART:20270117T020000Z
+DTEND:20270117T050000Z
+LAST-MODIFIED:20261214T171753Z
+SUMMARY:Girls Who Do It All Monthly Social
+DESCRIPTION:Event Type: Wellness/Social\nOpen To: Members & Ticketed Guests
+ \nTickets: Free for the first 5 members\, $20 for guests\n\nPurchase Ticke
+ ts Here: https://bumble.com/bff/invite/5404117e-f6d3-4c28-ac60-2d573b9e73e
+ 2\n\nThe Girls Who Do It All Monthly Social is a welcoming\, activity-base
+ d gathering created to help women connect naturally and build genuine frie
+ ndships in Denver. \n\nEach month will feature a different themed experien
+ ce—from creative activities and games to wellness\, food\, and seasonal 
+ celebrations—so there is always something new to look forward to. \n\nGu
+ ests will walk away with new connections\, shared memories\, and a communi
+ ty of women to continue exploring the city and doing life with.\n\nInstruc
+ tor: Cass CdeBaca\n\nCheck registration for access and pricing.\n\nPublicl
+ y listed\; guest eligibility and registration requirements vary. This is n
+ ot an RSVP.\n\nhttps://share.fitdegree.com/?r=4425348
+LOCATION:The Attic - Archipelago | 2345 7th Street
+URL:https://share.fitdegree.com/?r=4425348
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:archipelago-4197654@denver-community-event-feeds
-DTSTAMP:20261214T074854Z
+DTSTAMP:20261215T100151Z
 DTSTART:20270117T200000Z
 DTEND:20270117T213000Z
 LAST-MODIFIED:20260720T224345Z
@@ -667,7 +692,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:archipelago-4360587@denver-community-event-feeds
-DTSTAMP:20261214T074854Z
+DTSTAMP:20261215T100151Z
 DTSTART:20270120T193000Z
 DTEND:20270120T213000Z
 LAST-MODIFIED:20261030T174452Z
@@ -717,8 +742,33 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:archipelago-4425330@denver-community-event-feeds
+DTSTAMP:20261215T100151Z
+DTSTART:20270126T020000Z
+DTEND:20270126T040000Z
+LAST-MODIFIED:20261214T160952Z
+SUMMARY:Conscious Breathwork
+DESCRIPTION:Event Type: Wellness\nOpen to: Members + Ticketed Guests\nTicke
+ t Cost: Free for Members\, $55 for Guests\n\n*Please bring* yoga mat\, eye
+  cover\, blanket\, pillow\, and anything else you need to create a comfort
+ able nest. \n\nABOUT THE EVENT:\n\nWhether you are new to breathwork\, exp
+ erienced\, or somewhere in between\, this workshop is for you! \n\nPotenti
+ al Benefits from Breathwork: \n- Reduce stress and anxiety\n- Optimize and
+  improve your physical state of being\n- Releasing patterns and stories th
+ at no longer serve you\n- Safe way to achieve an altered state of consciou
+ sness\n- Clarity\, peace\, calm\, flow\, love\, and so much more...\n\n\n\
+ nPlease visit: www.amarsi.love/prep for details on how to prepare.\n\nInst
+ ructor: Claudia Nanino\n\nPayment may be required.\n\nPublicly listed\; gu
+ est eligibility and registration requirements vary. This is not an RSVP.\n
+ \nhttps://share.fitdegree.com/?r=4425330
+LOCATION:The Attic - Archipelago | 2345 7th Street
+URL:https://share.fitdegree.com/?r=4425330
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:archipelago-4360588@denver-community-event-feeds
-DTSTAMP:20261214T074854Z
+DTSTAMP:20261215T100151Z
 DTSTART:20270127T193000Z
 DTEND:20270127T213000Z
 LAST-MODIFIED:20261030T174452Z
@@ -769,7 +819,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:archipelago-4384193@denver-community-event-feeds
-DTSTAMP:20261214T074854Z
+DTSTAMP:20261215T100151Z
 DTSTART:20270128T180000Z
 DTEND:20270128T200000Z
 LAST-MODIFIED:20261116T165401Z
@@ -806,7 +856,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:archipelago-4421747@denver-community-event-feeds
-DTSTAMP:20261214T074854Z
+DTSTAMP:20261215T100151Z
 DTSTART:20270129T020000Z
 DTEND:20270129T050000Z
 LAST-MODIFIED:20261211T003342Z
@@ -836,7 +886,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:archipelago-4421749@denver-community-event-feeds
-DTSTAMP:20261214T074854Z
+DTSTAMP:20261215T100151Z
 DTSTART:20270129T020000Z
 DTEND:20270129T050000Z
 LAST-MODIFIED:20261211T003428Z
@@ -865,7 +915,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:archipelago-4197538@denver-community-event-feeds
-DTSTAMP:20261214T074854Z
+DTSTAMP:20261215T100151Z
 DTSTART:20270207T200000Z
 DTEND:20270207T213000Z
 LAST-MODIFIED:20260720T191654Z
@@ -896,8 +946,52 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:archipelago-4425378@denver-community-event-feeds
+DTSTAMP:20261215T100151Z
+DTSTART:20270211T010000Z
+DTEND:20270211T041500Z
+LAST-MODIFIED:20261214T165602Z
+SUMMARY:Denver Circling Night
+DESCRIPTION:Event Type: Wellness/Social\nOpen To: Members & Ticketed Guests
+ \nTickets: Free for the first 5 members\, $40 for guests\n\nOnly 5 free me
+ mber spots\, first come first served. Once they're gone\, grab a guest tic
+ ket here: https://coloradoconnectioncollective.com/events\n\nABOUT THE EVE
+ NT:\n\nWhat if you could drop the small talk and experience conversations 
+ that leave you feeling truly seen\, heard\, and understood? What if deep\,
+  meaningful connection was something you could cultivate with anyone?\n\nT
+ his gathering is an opportunity to step into a different way of relating\,
+  one that brings clarity\, presence\, and profound connection. Through Cir
+ cling® and authentic relating exercises\, we’ll slow down\, tune in\, a
+ nd explore what it’s like to be fully ourselves in connection with other
+ s.\n\nWHAT YOU MAY EXPERIENCE:\n• A deeper sense of presence and connect
+ ion in your interactions\n• Conversations that move beyond the surface a
+ nd into something real\n• The power of being fully seen and appreciated 
+ just as you are\n• Insights into your own patterns in relationships\n•
+  A shift in how you experience yourself and others\n\nJoin us every 2nd We
+ dnesday and experience the kind of conversations that leave you feeling mo
+ re alive\, connected\, and deeply understood.\n\nWe’ll be starting at 6:
+ 00 PM\, so we kindly ask that you arrive between 5:50 and 5:55 PM to get s
+ ettled. To honor the experience for everyone\, doors will close at 6:10 PM
+ .\n\nThis is an event facilitated by the Colorado Connection Collective in
+  collaboration with Archipelago. \n\n_\n\nThe term “Circling®” is a r
+ egistered trademark. We\, Mat Weddle and Jake Favor\, have licenses from T
+ he International Circling Federation to use the term\, in accordance with 
+ their guidelines\, in relation to the Circling facilitation we offer. We a
+ re certified through The Circling Institute lineage. You can read about th
+ e unique distinctions between the three lineages\, as well as the standard
+ s of service required of licensees\, on the International Circling Federat
+ ion website.\n\nInstructor: Colorado Connection Collective\n\nPayment may 
+ be required.\n\nPublicly listed\; guest eligibility and registration requi
+ rements vary. This is not an RSVP.\n\nhttps://share.fitdegree.com/?r=44253
+ 78
+LOCATION:The Attic - Archipelago | 2345 7th Street
+URL:https://share.fitdegree.com/?r=4425378
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:archipelago-4340804@denver-community-event-feeds
-DTSTAMP:20261214T074854Z
+DTSTAMP:20261215T100151Z
 DTSTART:20270214T010000Z
 DTEND:20270214T050000Z
 LAST-MODIFIED:20261123T230236Z
@@ -977,7 +1071,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:archipelago-4384315@denver-community-event-feeds
-DTSTAMP:20261214T074854Z
+DTSTAMP:20261215T100151Z
 DTSTART:20270219T020000Z
 DTEND:20270219T040000Z
 LAST-MODIFIED:20261116T184851Z
@@ -1004,7 +1098,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:archipelago-4384316@denver-community-event-feeds
-DTSTAMP:20261214T074854Z
+DTSTAMP:20261215T100151Z
 DTSTART:20270219T020000Z
 DTEND:20270219T040000Z
 LAST-MODIFIED:20261116T184938Z
@@ -1032,7 +1126,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:archipelago-4384325@denver-community-event-feeds
-DTSTAMP:20261214T074854Z
+DTSTAMP:20261215T100151Z
 DTSTART:20270220T020000Z
 DTEND:20270220T050000Z
 LAST-MODIFIED:20261116T193307Z
@@ -1069,8 +1163,33 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:archipelago-4425405@denver-community-event-feeds
+DTSTAMP:20261215T100151Z
+DTSTART:20270221T020000Z
+DTEND:20270221T050000Z
+LAST-MODIFIED:20261214T171807Z
+SUMMARY:Girls Who Do It All Monthly Social
+DESCRIPTION:Event Type: Wellness/Social\nOpen To: Members & Ticketed Guests
+ \nTickets: Free for the first 5 members\, $20 for guests\n\nPurchase Ticke
+ ts Here: https://bumble.com/bff/invite/5404117e-f6d3-4c28-ac60-2d573b9e73e
+ 2\n\nThe Girls Who Do It All Monthly Social is a welcoming\, activity-base
+ d gathering created to help women connect naturally and build genuine frie
+ ndships in Denver. \n\nEach month will feature a different themed experien
+ ce—from creative activities and games to wellness\, food\, and seasonal 
+ celebrations—so there is always something new to look forward to. \n\nGu
+ ests will walk away with new connections\, shared memories\, and a communi
+ ty of women to continue exploring the city and doing life with.\n\nInstruc
+ tor: Cass CdeBaca\n\nCheck registration for access and pricing.\n\nPublicl
+ y listed\; guest eligibility and registration requirements vary. This is n
+ ot an RSVP.\n\nhttps://share.fitdegree.com/?r=4425405
+LOCATION:The Attic - Archipelago | 2345 7th Street
+URL:https://share.fitdegree.com/?r=4425405
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:archipelago-4197553@denver-community-event-feeds
-DTSTAMP:20261214T074854Z
+DTSTAMP:20261215T100151Z
 DTSTART:20270221T200000Z
 DTEND:20270221T213000Z
 LAST-MODIFIED:20260720T192229Z
@@ -1099,8 +1218,33 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:archipelago-4425331@denver-community-event-feeds
+DTSTAMP:20261215T100151Z
+DTSTART:20270224T020000Z
+DTEND:20270224T040000Z
+LAST-MODIFIED:20261214T161106Z
+SUMMARY:Conscious Breathwork
+DESCRIPTION:Event Type: Wellness\nOpen to: Members + Ticketed Guests\nTicke
+ t Cost: Free for Members\, $55 for Guests\n\n*Please bring* yoga mat\, eye
+  cover\, blanket\, pillow\, and anything else you need to create a comfort
+ able nest. \n\nABOUT THE EVENT:\n\nWhether you are new to breathwork\, exp
+ erienced\, or somewhere in between\, this workshop is for you! \n\nPotenti
+ al Benefits from Breathwork: \n- Reduce stress and anxiety\n- Optimize and
+  improve your physical state of being\n- Releasing patterns and stories th
+ at no longer serve you\n- Safe way to achieve an altered state of consciou
+ sness\n- Clarity\, peace\, calm\, flow\, love\, and so much more...\n\n\n\
+ nPlease visit: www.amarsi.love/prep for details on how to prepare.\n\nInst
+ ructor: Claudia Nanino\n\nPayment may be required.\n\nPublicly listed\; gu
+ est eligibility and registration requirements vary. This is not an RSVP.\n
+ \nhttps://share.fitdegree.com/?r=4425331
+LOCATION:The Attic - Archipelago | 2345 7th Street
+URL:https://share.fitdegree.com/?r=4425331
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:archipelago-4421910@denver-community-event-feeds
-DTSTAMP:20261214T074854Z
+DTSTAMP:20261215T100151Z
 DTSTART:20270226T013000Z
 DTEND:20270226T033000Z
 LAST-MODIFIED:20261211T183815Z
@@ -1149,8 +1293,184 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:archipelago-4425403@denver-community-event-feeds
+DTSTAMP:20261215T100151Z
+DTSTART:20270228T023000Z
+DTEND:20270228T040000Z
+LAST-MODIFIED:20261214T173454Z
+SUMMARY:Good People\, Bad Influence: A Stand Up Comedy Show
+DESCRIPTION:Event Type: Comedy\nOpen To: Members & Ticketed Guests\nTickets
+ : Free for the first 5 members\, $10 for guests\n\nJoin host Adam Peña fo
+ r a monthly stand-up comedy show at Archipelago featuring a lineup of gues
+ t comedians and headliner to close out the night.\n\nAn intimate room and 
+ material you probably shouldn't repeat at work. Come with friends\, bring 
+ a date\, or show up solo. \n\nDrinks and snacks available with suggested d
+ onations. Space is limited\, grab your tickets in advance.\n\nPresented by
+  Good Boy Productions.\n\nInstructor: Adam Peña\n\nPayment may be require
+ d.\n\nPublicly listed\; guest eligibility and registration requirements va
+ ry. This is not an RSVP.\n\nhttps://share.fitdegree.com/?r=4425403
+LOCATION:The Attic - Archipelago | 2345 7th Street
+URL:https://share.fitdegree.com/?r=4425403
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:archipelago-4425417@denver-community-event-feeds
+DTSTAMP:20261215T100151Z
+DTSTART:20270307T200000Z
+DTEND:20270307T213000Z
+LAST-MODIFIED:20261214T172509Z
+SUMMARY:The Balanced Soul Strategy: Making Room for What You Feel
+DESCRIPTION:Event Type: Wellness\nOpen To: Members & Ticketed Guests\nTicke
+ ts: Free for Members\, $25 for Guests\n\nABOUT THE EVENT:\n\nMost of us le
+ arned to manage our feelings\, not feel them. This session makes room for 
+ the ones\nyou've been carrying — slowly\, gently\, entirely at your own 
+ pace. Guided breathing settles the\nnervous system enough for what you fee
+ l to have somewhere to land\; you decide how far to go.\nOn The Soul Wheel
+ \, this is Emotional Health — one of your eight areas of life.\n\n_\n\nE
+ ach 90-minute session stands alone — come to one\, or work through the w
+ hole wheel. We pair honest self-assessment on one area of life with simple
+  guided breathing — a direct\, practical way to work with your nervous s
+ ystem\, which is where change actually sticks — plus a settling meditati
+ on and optional sharing. \n\nNo experience needed\; mats and blankets prov
+ ided — just wear comfortable clothes and bring a pen and a journal. If y
+ ou're pregnant or managing a heart condition\, epilepsy\, or a recent surg
+ ery\, mention it when you arrive: every practice has a\ngentle alternative
+ .\n\nInstructor: Sara Christine\n\nPayment may be required.\n\nPublicly li
+ sted\; guest eligibility and registration requirements vary. This is not a
+ n RSVP.\n\nhttps://share.fitdegree.com/?r=4425417
+LOCATION:The Attic - Archipelago | 2345 7th Street
+URL:https://share.fitdegree.com/?r=4425417
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:archipelago-4425379@denver-community-event-feeds
+DTSTAMP:20261215T100151Z
+DTSTART:20270311T010000Z
+DTEND:20270311T041500Z
+LAST-MODIFIED:20261214T165602Z
+SUMMARY:Denver Circling Night
+DESCRIPTION:Event Type: Wellness/Social\nOpen To: Members & Ticketed Guests
+ \nTickets: Free for the first 5 members\, $40 for guests\n\nOnly 5 free me
+ mber spots\, first come first served. Once they're gone\, grab a guest tic
+ ket here: https://coloradoconnectioncollective.com/events\n\nABOUT THE EVE
+ NT:\n\nWhat if you could drop the small talk and experience conversations 
+ that leave you feeling truly seen\, heard\, and understood? What if deep\,
+  meaningful connection was something you could cultivate with anyone?\n\nT
+ his gathering is an opportunity to step into a different way of relating\,
+  one that brings clarity\, presence\, and profound connection. Through Cir
+ cling® and authentic relating exercises\, we’ll slow down\, tune in\, a
+ nd explore what it’s like to be fully ourselves in connection with other
+ s.\n\nWHAT YOU MAY EXPERIENCE:\n• A deeper sense of presence and connect
+ ion in your interactions\n• Conversations that move beyond the surface a
+ nd into something real\n• The power of being fully seen and appreciated 
+ just as you are\n• Insights into your own patterns in relationships\n•
+  A shift in how you experience yourself and others\n\nJoin us every 2nd We
+ dnesday and experience the kind of conversations that leave you feeling mo
+ re alive\, connected\, and deeply understood.\n\nWe’ll be starting at 6:
+ 00 PM\, so we kindly ask that you arrive between 5:50 and 5:55 PM to get s
+ ettled. To honor the experience for everyone\, doors will close at 6:10 PM
+ .\n\nThis is an event facilitated by the Colorado Connection Collective in
+  collaboration with Archipelago. \n\n_\n\nThe term “Circling®” is a r
+ egistered trademark. We\, Mat Weddle and Jake Favor\, have licenses from T
+ he International Circling Federation to use the term\, in accordance with 
+ their guidelines\, in relation to the Circling facilitation we offer. We a
+ re certified through The Circling Institute lineage. You can read about th
+ e unique distinctions between the three lineages\, as well as the standard
+ s of service required of licensees\, on the International Circling Federat
+ ion website.\n\nInstructor: Colorado Connection Collective\n\nPayment may 
+ be required.\n\nPublicly listed\; guest eligibility and registration requi
+ rements vary. This is not an RSVP.\n\nhttps://share.fitdegree.com/?r=44253
+ 79
+LOCATION:The Attic - Archipelago | 2345 7th Street
+URL:https://share.fitdegree.com/?r=4425379
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:archipelago-4425407@denver-community-event-feeds
+DTSTAMP:20261215T100151Z
+DTSTART:20270321T010000Z
+DTEND:20270321T040000Z
+LAST-MODIFIED:20261214T171820Z
+SUMMARY:Girls Who Do It All Monthly Social
+DESCRIPTION:Event Type: Wellness/Social\nOpen To: Members & Ticketed Guests
+ \nTickets: Free for the first 5 members\, $20 for guests\n\nPurchase Ticke
+ ts Here: https://bumble.com/bff/invite/5404117e-f6d3-4c28-ac60-2d573b9e73e
+ 2\n\nThe Girls Who Do It All Monthly Social is a welcoming\, activity-base
+ d gathering created to help women connect naturally and build genuine frie
+ ndships in Denver. \n\nEach month will feature a different themed experien
+ ce—from creative activities and games to wellness\, food\, and seasonal 
+ celebrations—so there is always something new to look forward to. \n\nGu
+ ests will walk away with new connections\, shared memories\, and a communi
+ ty of women to continue exploring the city and doing life with.\n\nInstruc
+ tor: Cass CdeBaca\n\nCheck registration for access and pricing.\n\nPublicl
+ y listed\; guest eligibility and registration requirements vary. This is n
+ ot an RSVP.\n\nhttps://share.fitdegree.com/?r=4425407
+LOCATION:The Attic - Archipelago | 2345 7th Street
+URL:https://share.fitdegree.com/?r=4425407
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:archipelago-4425419@denver-community-event-feeds
+DTSTAMP:20261215T100151Z
+DTSTART:20270324T003000Z
+DTEND:20270324T020000Z
+LAST-MODIFIED:20261214T172628Z
+SUMMARY:The Balanced Soul Strategy: Clearing the Fog
+DESCRIPTION:Event Type: Wellness\nOpen To: Members & Ticketed Guests\nTicke
+ ts: Free for Members\, $25 for Guests\n\nABOUT THE EVENT:\n\nIf your mind 
+ feels like forty open browser tabs\, this one's for you. We use slow breat
+ hing to quiet the mental noise\, then look honestly at where your thinking
+  feels clear\, where it feels stuck\, and what steadier ground could look 
+ like. On The Soul Wheel\, this is Mental Clarity & Growth — one of your 
+ eight areas of life.\n\n_\n\nEach 90-minute session stands alone — come 
+ to one\, or work through the whole wheel. We pair honest self-assessment o
+ n one area of life with simple guided breathing — a direct\, practical w
+ ay to work with your nervous system\, which is where change actually stick
+ s — plus a settling meditation and optional sharing. \n\nNo experience n
+ eeded\; mats and blankets provided — just wear comfortable clothes and b
+ ring a pen and a journal. If you're pregnant or managing a heart condition
+ \, epilepsy\, or a recent surgery\, mention it when you arrive: every prac
+ tice has a\ngentle alternative.\n\nInstructor: Sara Christine\n\nPayment m
+ ay be required.\n\nPublicly listed\; guest eligibility and registration re
+ quirements vary. This is not an RSVP.\n\nhttps://share.fitdegree.com/?r=44
+ 25419
+LOCATION:The Attic - Archipelago | 2345 7th Street
+URL:https://share.fitdegree.com/?r=4425419
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:archipelago-4425332@denver-community-event-feeds
+DTSTAMP:20261215T100151Z
+DTSTART:20270325T010000Z
+DTEND:20270325T030000Z
+LAST-MODIFIED:20261214T161246Z
+SUMMARY:Conscious Breathwork
+DESCRIPTION:Event Type: Wellness\nOpen to: Members + Ticketed Guests\nTicke
+ t Cost: Free for Members\, $55 for Guests\n\n*Please bring* yoga mat\, eye
+  cover\, blanket\, pillow\, and anything else you need to create a comfort
+ able nest. \n\nABOUT THE EVENT:\n\nWhether you are new to breathwork\, exp
+ erienced\, or somewhere in between\, this workshop is for you! \n\nPotenti
+ al Benefits from Breathwork: \n- Reduce stress and anxiety\n- Optimize and
+  improve your physical state of being\n- Releasing patterns and stories th
+ at no longer serve you\n- Safe way to achieve an altered state of consciou
+ sness\n- Clarity\, peace\, calm\, flow\, love\, and so much more...\n\n\n\
+ nPlease visit: www.amarsi.love/prep for details on how to prepare.\n\nInst
+ ructor: Claudia Nanino\n\nPayment may be required.\n\nPublicly listed\; gu
+ est eligibility and registration requirements vary. This is not an RSVP.\n
+ \nhttps://share.fitdegree.com/?r=4425332
+LOCATION:The Attic - Archipelago | 2345 7th Street
+URL:https://share.fitdegree.com/?r=4425332
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:archipelago-4384340@denver-community-event-feeds
-DTSTAMP:20261214T074854Z
+DTSTAMP:20261215T100151Z
 DTSTART:20270326T010000Z
 DTEND:20270326T030000Z
 LAST-MODIFIED:20261210T213128Z
@@ -1184,7 +1504,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:archipelago-4384342@denver-community-event-feeds
-DTSTAMP:20261214T074854Z
+DTSTAMP:20261215T100151Z
 DTSTART:20270326T010000Z
 DTEND:20270326T030000Z
 LAST-MODIFIED:20261210T213142Z
@@ -1218,7 +1538,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:archipelago-4384344@denver-community-event-feeds
-DTSTAMP:20261214T074854Z
+DTSTAMP:20261215T100151Z
 DTSTART:20270327T010000Z
 DTEND:20270327T040000Z
 LAST-MODIFIED:20261116T193320Z
@@ -1251,6 +1571,58 @@ DESCRIPTION:Event Type: Social\nOpen To: Members Only!\nTickets: Free for M
  .\n\nhttps://share.fitdegree.com/?r=4384344
 LOCATION:The Attic - Archipelago | 2345 7th Street
 URL:https://share.fitdegree.com/?r=4384344
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:archipelago-4425404@denver-community-event-feeds
+DTSTAMP:20261215T100151Z
+DTSTART:20270328T013000Z
+DTEND:20270328T030000Z
+LAST-MODIFIED:20261214T173454Z
+SUMMARY:Good People\, Bad Influence: A Stand Up Comedy Show
+DESCRIPTION:Event Type: Comedy\nOpen To: Members & Ticketed Guests\nTickets
+ : Free for the first 5 members\, $10 for guests\n\nJoin host Adam Peña fo
+ r a monthly stand-up comedy show at Archipelago featuring a lineup of gues
+ t comedians and headliner to close out the night.\n\nAn intimate room and 
+ material you probably shouldn't repeat at work. Come with friends\, bring 
+ a date\, or show up solo. \n\nDrinks and snacks available with suggested d
+ onations. Space is limited\, grab your tickets in advance.\n\nPresented by
+  Good Boy Productions.\n\nInstructor: Adam Peña\n\nPayment may be require
+ d.\n\nPublicly listed\; guest eligibility and registration requirements va
+ ry. This is not an RSVP.\n\nhttps://share.fitdegree.com/?r=4425404
+LOCATION:The Attic - Archipelago | 2345 7th Street
+URL:https://share.fitdegree.com/?r=4425404
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:archipelago-4425438@denver-community-event-feeds
+DTSTAMP:20261215T100151Z
+DTSTART:20270407T003000Z
+DTEND:20270407T020000Z
+LAST-MODIFIED:20261214T173725Z
+SUMMARY:The Balanced Soul Strategy: What Lights You Up
+DESCRIPTION:Event Type: Wellness\nOpen To: Members & Ticketed Guests\nTicke
+ ts: Free for Members\, $25 for Guests\n\nABOUT THE EVENT:\n\noy is not a r
+ eward for finishing everything else. This session treats play\, creativity
+ \, and delight as necessities — we breathe\, we loosen up\, and we get h
+ onest about how much room your life currently leaves for what makes you fe
+ el alive. On The Soul Wheel\, this is Creative Expression & Joy — one of
+  your eight areas of life.\n\n_\n\nEach 90-minute session stands alone —
+  come to one\, or work through the whole wheel. We pair honest self-assess
+ ment on one area of life with simple guided breathing — a direct\, pract
+ ical way to work with your nervous system\, which is where change actually
+  sticks — plus a settling meditation and optional sharing. \n\nNo experi
+ ence needed\; mats and blankets provided — just wear comfortable clothes
+  and bring a pen and a journal. If you're pregnant or managing a heart con
+ dition\, epilepsy\, or a recent surgery\, mention it when you arrive: ever
+ y practice has a\ngentle alternative.\n\nInstructor: Sara Christine\n\nPay
+ ment may be required.\n\nPublicly listed\; guest eligibility and registrat
+ ion requirements vary. This is not an RSVP.\n\nhttps://share.fitdegree.com
+ /?r=4425438
+LOCATION:The Attic - Archipelago | 2345 7th Street
+URL:https://share.fitdegree.com/?r=4425438
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
