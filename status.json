@@ -1,20 +1,20 @@
 {
-  "checkedAt": "2026-12-20T21:31:50.056Z",
+  "checkedAt": "2026-12-21T05:30:06.669Z",
   "sources": {
     "mingle-professional": {
       "ok": true,
       "count": 19,
-      "lastSuccess": "2026-12-20T21:31:50.056Z"
+      "lastSuccess": "2026-12-21T05:30:06.669Z"
     },
     "archipelago": {
       "ok": true,
-      "count": 41,
-      "lastSuccess": "2026-12-20T21:31:50.056Z"
+      "count": 40,
+      "lastSuccess": "2026-12-21T05:30:06.669Z"
     },
     "cerebral-congress-park": {
       "ok": true,
       "count": 15,
-      "lastSuccess": "2026-12-20T21:31:50.056Z"
+      "lastSuccess": "2026-12-21T05:30:06.669Z"
     },
     "ephemeral": {
       "ok": false,
@@ -25,17 +25,17 @@
     "cmc-timed": {
       "ok": true,
       "count": 19,
-      "lastSuccess": "2026-12-20T21:31:50.056Z"
+      "lastSuccess": "2026-12-21T05:30:06.669Z"
     },
     "chaos-bloom": {
       "ok": true,
       "count": 88,
-      "lastSuccess": "2026-12-20T21:31:50.056Z"
+      "lastSuccess": "2026-12-21T05:30:06.669Z"
     },
     "clayton": {
       "ok": true,
       "count": 59,
-      "lastSuccess": "2026-12-20T21:31:50.056Z"
+      "lastSuccess": "2026-12-21T05:30:06.669Z"
     }
   }
 }
