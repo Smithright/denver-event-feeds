@@ -1,20 +1,21 @@
 {
-  "checkedAt": "2026-12-25T22:49:34.425Z",
+  "checkedAt": "2026-12-26T05:47:06.815Z",
   "sources": {
     "mingle-professional": {
       "ok": true,
       "count": 19,
-      "lastSuccess": "2026-12-25T22:49:34.425Z"
+      "lastSuccess": "2026-12-26T05:47:06.815Z"
     },
     "archipelago": {
       "ok": true,
       "count": 40,
-      "lastSuccess": "2026-12-25T22:49:34.425Z"
+      "lastSuccess": "2026-12-26T05:47:06.815Z"
     },
     "cerebral-congress-park": {
-      "ok": true,
+      "ok": false,
+      "lastSuccess": "2026-12-25T22:49:34.425Z",
       "count": 15,
-      "lastSuccess": "2026-12-25T22:49:34.425Z"
+      "error": "Cerebral dated Run Club listings missing"
     },
     "ephemeral": {
       "ok": false,
@@ -25,17 +26,17 @@
     "cmc-timed": {
       "ok": true,
       "count": 20,
-      "lastSuccess": "2026-12-25T22:49:34.425Z"
+      "lastSuccess": "2026-12-26T05:47:06.815Z"
     },
     "chaos-bloom": {
       "ok": true,
-      "count": 120,
-      "lastSuccess": "2026-12-25T22:49:34.425Z"
+      "count": 123,
+      "lastSuccess": "2026-12-26T05:47:06.815Z"
     },
     "clayton": {
       "ok": true,
       "count": 59,
-      "lastSuccess": "2026-12-25T22:49:34.425Z"
+      "lastSuccess": "2026-12-26T05:47:06.815Z"
     }
   }
 }
